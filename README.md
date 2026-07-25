@@ -1,9 +1,9 @@
 # Intro
-Full Name- SAKSHAM VERMA
-Email Address- sakshamv855@gmail.com
-GitHub Username- ToContactSaksham
-Selected Website- https://pavnaschoolaligarh.com/
-Technologies Used-
+-Full Name- SAKSHAM VERMA
+-Email Address- sakshamv855@gmail.com
+-GitHub Username- ToContactSaksham
+-Selected Website- https://pavnaschoolaligarh.com/
+-Technologies Used-
 -TanStack Start
 - TypeScript
 - React
